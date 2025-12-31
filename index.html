@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>BinValy | AI Company</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: radial-gradient(circle at top, #0a1a2f, #000);
+      color: #e0f7ff;
+    }
+
+    /* COMING SOON */
+    #coming-soon {
+      position: fixed;
+      inset: 0;
+      background: radial-gradient(circle at center, #0a1a2f, #000);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      z-index: 9999;
+      animation: fadeOut 1.5s ease forwards;
+      animation-delay: 3s;
+    }
+
+    #coming-soon h1 {
+      font-size: 90px;
+      font-weight: 900;
+      color: #5de6ff;
+      letter-spacing: 4px;
+    }
+
+    #coming-soon p {
+      margin-top: 18px;
+      font-size: 26px;
+      letter-spacing: 6px;
+    }
+
+    @keyframes fadeOut {
+      to {
+        opacity: 0;
+        visibility: hidden;
+      }
+    }
+
+    header {
+      padding: 20px 50px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: rgba(0,0,0,0.6);
+      position: sticky;
+      top: 0;
+    }
+
+    header h2 {
+      color: #5de6ff;
+    }
+
+    nav a {
+      margin-left: 25px;
+      text-decoration: none;
+      color: #e0f7ff;
+      font-weight: 500;
+    }
+
+    nav a:hover {
+      color: #5de6ff;
+    }
+
+    .hero {
+      height: 90vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .hero h1 {
+      font-size: 50px;
+    }
+
+    .hero span {
+      color: #5de6ff;
+    }
+
+    .hero p {
+      margin: 20px 0;
+      max-width: 620px;
+      font-size: 18px;
+    }
+
+    .glow-text {
+      margin-top: 15px;
+      font-size: 20px;
+      font-weight: bold;
+      text-transform: uppercase;
+      text-shadow:
+        0 0 6px #5de6ff,
+        0 0 18px #5de6ff,
+        0 0 30px #5de6ff;
+    }
+
+    section {
+      padding: 80px 60px;
+      text-align: center;
+    }
+
+    section h2 {
+      font-size: 36px;
+      color: #5de6ff;
+      margin-bottom: 25px;
+    }
+
+    /* CONTACT STYLE */
+    .contact-item {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      margin-top: 14px;
+      font-size: 18px;
+    }
+
+    .contact-item a {
+      color: #5de6ff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .contact-item a:hover {
+      text-decoration: underline;
+    }
+
+    .icon-instagram {
+      width: 20px;
+      height: 20px;
+      fill: #e1306c;
+    }
+
+    footer {
+      padding: 20px;
+      text-align: center;
+      background: #000;
+      opacity: 0.85;
+    }
+
+    footer a {
+      color: #5de6ff;
+      text-decoration: none;
+      margin-left: 10px;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+.brand-logo {
+  width: 32px;
+  height: auto;
+
+  /* REMOVE ALL BOX EFFECTS */
+  background: transparent;
+  border: none;
+  outline: none;
+  box-shadow: none;
+
+  /* GLOW EFFECT */
+  filter:
+    drop-shadow(0 0 6px #5de6ff)
+    drop-shadow(0 0 14px #5de6ff);
+
+  display: block;
+}
+/* GLOWY TEXT */
+.brand-text {
+  color: #5de6ff;
+  font-size: 22px;
+  font-weight: 600;
+  text-shadow:
+    0 0 6px #5de6ff,
+    0 0 14px #5de6ff,
+    0 0 24px rgba(93, 230, 255, 0.8);
+}
+
+  </style>
+</head>
+
+<body>
+
+  <!-- COMING SOON -->
+  <div id="coming-soon">
+    <h1>BinValy</h1>
+    <p>COMING SOON</p>
+  </div>
+
+  <!-- HEADER -->
+<header>
+  <div class="brand">
+    <img src="brain.png" class="brand-logo">
+    <h2 class="brand-text">BinValy</h2>
+  </div>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+  <!-- HERO -->
+  <div class="hero">
+    <h1>AI Innovation<br><span>Starts Here</span></h1>
+    <p>BinValy is building next-generation artificial intelligence</p>
+    <div class="glow-text">it’s not just a company, it’s a new life</div>
+  </div>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <h2>About Us</h2>
+    <p>
+     BinValy is an AI company focused on giving life to ideas, people, and possibilities.<br><br>
+      THIS IS NOT JUST A COMPANY.<br><br>
+      It’s a belief in chances.<br>
+      A belief in creativity without limits.<br>
+      A belief that the future should belong to everyone.
+    </p>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <h2>Contact</h2>
+<!-- EMAIL -->
+    <div class="contact-item">
+      <span>📧</span>
+      <a href="mailto:binvalyprograming00@outlook.com">
+        binvalyprograming00@outlook.com
+      </a>
+    </div>
+
+    <!-- CALL -->
+    <div class="contact-item">
+      <span>📞</span>
+      <a href="tel:01515135986">
+        01515135986
+      </a>
+    </div>
+
+    <!-- INSTAGRAM -->
+    <div class="contact-item">
+      <svg class="icon-instagram" viewBox="0 0 24 24">
+        <path d="M7 2C4.243 2 2 4.243 2 7v10c0 2.757 2.243 5 5 5h10c2.757 0 5-2.243 5-5V7c0-2.757-2.243-5-5-5H7zm10 2c1.654 0 3 1.346 3 3v10c0 1.654-1.346 3-3 3H7c-1.654 0-3-1.346-3-3V7c0-1.654 1.346-3 3-3h10zm-5 3a5 5 0 100 10 5 5 0 000-10zm0 2a3 3 0 110 6 3 3 0 010-6zm5.5-.5a1.5 1.5 0 100 3 1.5 1.5 0 000-3z"/>
+      </svg>
+      <a
+        href="https://www.instagram.com/binvaly?igsh=bTc2NGRhcGZnZ2Vk"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        @binvaly
+      </a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    © 2026 BinValy. All rights reserved  |
+    <a href="privacy.html" target="_blank">Privacy Policy</a><br>
+    AJRI
+  </footer>
+
+  <script>
+    const comingSoon = document.getElementById("coming-soon");
+    comingSoon.addEventListener("click", () => {
+      comingSoon.style.display = "none";
+    });
+  </script>
+
+</body>
+</html>
